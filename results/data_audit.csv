@@ -1,0 +1,6 @@
+city,raw_rows,valid_hours,error_codes,zero_or_negative
+Delhi,23482,22375,53,1054
+Mumbai,21339,19637,0,1702
+Hyderabad,21577,19789,0,1788
+Chennai,18673,14664,65,3944
+Kolkata,7685,7244,0,441
